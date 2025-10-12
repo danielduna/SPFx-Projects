@@ -1,0 +1,31 @@
+{
+  "id": "618fc2f5-e5db-48b4-97fc-42754b0e38b1",
+  "alias": "HubCssApplicationCustomizer",
+  "componentType": "Extension",
+  "extensionType": "ApplicationCustomizer",
+  "version": "0.0.1",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "loaderConfig": {
+    "internalModuleBaseUrls": [
+      "<!-- PATH TO CDN -->"
+    ],
+    "entryModuleId": "hub-css-application-customizer",
+    "scriptResources": {
+      "hub-css-application-customizer": {
+        "type": "path",
+        "path": "hub-css-application-customizer_808e2f028dd33f65d324.js"
+      },
+      "@microsoft/sp-core-library": {
+        "type": "component",
+        "id": "7263c7d0-1d6a-45ec-8d85-d4d1d234171b",
+        "version": "1.21.1"
+      },
+      "@microsoft/sp-application-base": {
+        "type": "component",
+        "id": "4df9bb86-ab0a-4aab-ab5f-48bf167048fb",
+        "version": "1.21.1"
+      }
+    }
+  }
+}

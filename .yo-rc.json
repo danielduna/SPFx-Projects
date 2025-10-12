@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.16.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "events-button-removal",
+    "libraryId": "679d8257-51b6-4ab4-8cdd-0682e8ffecda",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "Events Button Removal",
+    "solutionShortDescription": "Events Button Removal description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

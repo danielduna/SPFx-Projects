@@ -1,0 +1,12 @@
+node_modules/
+dist/
+lib/
+temp/
+.sharepoint/
+config/package-solution.json
+*.sppkg
+*.suo
+*.user
+*.log
+*.DS_Store
+*.tmp
