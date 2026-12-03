@@ -1,12 +1,25 @@
+﻿# Dependencies
 node_modules/
-dist/
+
+# Build output
 lib/
+dist/
 temp/
-.sharepoint/
-config/package-solution.json
+release/
+coverage/
+.heft/
 *.sppkg
-*.suo
-*.user
+sharepoint/solution/debug/
+*.module.scss.ts
+
+# Logs
 *.log
-*.DS_Store
-*.tmp
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db

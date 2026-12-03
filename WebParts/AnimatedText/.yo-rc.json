@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.4",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "spfx-animated-text",
+    "libraryId": "973b43d1-9e31-4e3d-98fd-950528c775af",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-animated-text",
+    "solutionShortDescription": "spfx-animated-text description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

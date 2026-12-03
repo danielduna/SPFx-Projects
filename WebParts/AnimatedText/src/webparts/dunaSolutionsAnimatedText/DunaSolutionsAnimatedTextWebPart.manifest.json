@@ -1,0 +1,30 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "456f9c87-080f-4362-a42b-6a4b049fd83f",
+  "alias": "DunaSolutionsAnimatedTextV2WebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart",
+    "SharePointFullPage",
+    "TeamsPersonalApp",
+    "TeamsTab"
+  ],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": { "default": "Text" },
+      "title": { "default": "Duna Solutions Animated Text (V2)" },
+      "description": { "default": "Displays animated text with simple CSS effects." },
+      "officeFabricIconFontName": "TextBox",
+      "properties": {
+        "text": "Your animated text here",
+        "animationType": "fade",
+        "textAlign": "center"
+      }
+    }
+  ]
+}

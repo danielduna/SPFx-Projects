@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
-  <CustomAction
-      Title="HubCss"
-      Location="ClientSideExtension.ApplicationCustomizer"
-      ClientSideComponentId="618fc2f5-e5db-48b4-97fc-42754b0e38b1"
-      ClientSideComponentProperties="{}">
-  </CustomAction>
-</Elements>

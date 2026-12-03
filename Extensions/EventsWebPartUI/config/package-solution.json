@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "hideaddevent-client-side-solution",
+    "id": "679d8257-51b6-4ab4-8cdd-0682e8ffecda",
+    "version": "1.0.1.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": false,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Your Org",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": ""
+    },
+    "metadata": {
+      "shortDescription": { "default": "Hides the Events web part 'Add event' button on the hub site." },
+      "longDescription": { "default": "SPFx Application Customizer injecting CSS scoped to Events web part to hide the 'Add event' UI." },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "Application Extension - HubCss",
+        "description": "Deploys the Application Customizer",
+        "id": "604ddc79-d0a5-4251-982f-d950d02663d8",
+        "version": "1.0.1.0",
+        "assets": {
+          "elementManifests": ["elements.xml", "ClientSideInstance.xml"]
+        }
+      }
+    ]
+  },
+  "paths": { "zippedPackage": "solution/events-button-removal.sppkg" }
+}

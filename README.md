@@ -1,23 +1,41 @@
-# 🧩 SPFx Events Webpart UI
+﻿# SharePoint Framework (SPFx) Projects
 
-A custom SharePoint Framework (SPFx) solution designed to modify the default Events web part UI.  
-This package hides the “Add Event” button at the hub site level, allowing for cleaner and more controlled user experiences across connected sites.
+A collection of custom SharePoint Framework (SPFx) web parts and extensions developed by Duna Solutions to enhance SharePoint Online functionality and user experience.
 
----
+## Web Parts
 
-## 🧠 About This Repository
+| Project | Description | SPFx Version |
+| --- | --- | --- |
+| [Animated Text](./WebParts/AnimatedText) | Custom animated rich text with configurable animation effects. | 1.21.1 |
 
-This project demonstrates lightweight SharePoint customisation using SPFx and React — focusing on governance-friendly, targeted UI changes that don’t affect associated sites.
+## Extensions
 
-**Tech Stack**
-- 🧱 SPFx (SharePoint Framework)  
-- ⚛️ React  
-- 💻 TypeScript  
-- 🎨 CSS  
+| Project | Description | SPFx Version |
+| --- | --- | --- |
+| [Events WebPart UI](./Extensions/EventsWebPartUI) | Application Customizer that hides the native Add Event button. | 1.21.1 |
 
----
+## Technologies
 
-### 👨‍💻 Author
-**Daniel Duna**  
-Microsoft 365 & Modern Workplace Engineer  
-🔗 [LinkedIn](https://www.linkedin.com/in/dannyduna/)  
+- SharePoint Framework (SPFx)
+- TypeScript
+- React
+- SCSS
+- Fluent UI
+
+## Getting Started
+
+Each solution is maintained independently with its own source code, configuration, dependencies and documentation.
+
+Refer to the individual project README files for installation and deployment instructions.
+
+## Project Status
+
+These are existing development projects. Build and deployment validation following repository consolidation is pending.
+
+## Author
+
+**Daniel Duna | Duna Solutions**
+
+- [Portfolio](https://www.dunasolutions.co.uk/)
+- [GitHub](https://github.com/danielduna)
+- [LinkedIn](https://www.linkedin.com/in/dannyduna/)

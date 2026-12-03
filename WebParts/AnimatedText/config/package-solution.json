@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "Duna Solutions Animated Text",
+    "id": "73aa348b-4430-4b0b-a30b-d97d0b09b4f1",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Duna Solutions",
+      "websiteUrl": "https://www.dunasolutions.com",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": ""
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Animated text web part using CSS animations."
+      },
+      "longDescription": {
+        "default": "A simple SharePoint Framework web part that displays animated text using lightweight CSS animations."
+      },
+      "screenshotPaths": [],
+      "videoUrl": ""
+    },
+    "features": [
+      {
+        "title": "Duna Solutions Animated Text Feature",
+        "description": "Activates the Duna Solutions Animated Text web part.",
+        "id": "f62f2778-2f3f-4957-90d3-995c08800d96",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/animated-text-v2.sppkg"
+  }
+}

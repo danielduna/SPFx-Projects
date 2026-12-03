@@ -1,0 +1,300 @@
+/* Root text container - consistent layout between edit and preview */
+.textContainer {
+  display: block;
+  width: 100%;
+  text-align: inherit;
+  font-size: 1.5rem;
+  font-weight: 500;
+  opacity: 1;
+  animation-fill-mode: forwards;
+  transition: opacity 0.3s ease;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  line-height: 1.4;
+  margin: 0;
+  padding: 4px 0;
+  box-sizing: border-box;
+  font-family: inherit;
+  color: inherit;
+}
+
+/* Normalize RichText editor container (edit mode) */
+.textContainer :global(.ql-container),
+.textContainer :global(.ql-editor) {
+  padding: 0 !important;
+  margin: 0 !important;
+  text-align: inherit !important;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Base for animated elements */
+.animated {
+  opacity: 1;
+  animation-duration: 1.2s;
+  animation-timing-function: ease-out;
+  display: block;
+  width: 100%;
+  text-align: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+/* No animation */
+.none {
+  opacity: 1;
+  animation: none;
+}
+
+/* Fade In */
+.fade {
+  animation-name: fadeIn;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Scale Up */
+.scaleUp {
+  animation-name: scaleUp;
+}
+@keyframes scaleUp {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Scale Down */
+.scaleDown {
+  animation-name: scaleDown;
+}
+@keyframes scaleDown {
+  from { transform: scale(1.1); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Slide Top */
+.slideTop {
+  animation-name: slideTop;
+}
+@keyframes slideTop {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Slide Bottom */
+.slideBottom {
+  animation-name: slideBottom;
+}
+@keyframes slideBottom {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Slide Left */
+.slideLeft {
+  animation-name: slideLeft;
+}
+@keyframes slideLeft {
+  from { transform: translateX(-20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Slide Right */
+.slideRight {
+  animation-name: slideRight;
+}
+@keyframes slideRight {
+  from { transform: translateX(20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Zoom In */
+.zoomIn {
+  animation-name: zoomIn;
+}
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Zoom Out */
+.zoomOut {
+  animation-name: zoomOut;
+}
+@keyframes zoomOut {
+  from { transform: scale(1.2); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Word-by-word fade-in animation */
+.fadeInWord {
+  display: inline;
+  opacity: 0;
+  animation: fadeIn 0.6s ease-out forwards;
+  animation-fill-mode: both;
+}
+
+/* Screen reader only text */
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .animated,
+  .fadeInWord {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Responsive text */
+@media (max-width: 768px) {
+  .textContainer { font-size: 1.2rem; }
+}
+@media (max-width: 480px) {
+  .textContainer { font-size: 1rem; }
+}
+
+/* Preserve heading look in paragraph mode */
+.textContainer h1,
+.textContainer h2,
+.textContainer h3,
+.textContainer h4,
+.textContainer h5,
+.textContainer h6,
+.textContainer blockquote {
+  all: unset;
+  display: block;
+  margin: 0.5em 0;
+  font-weight: 600;
+  font-size: 1.3em;
+  line-height: 1.4;
+  text-align: inherit;
+  white-space: normal;
+}
+
+/* Preserve lists */
+.textContainer ul,
+.textContainer ol {
+  margin: 0.5em 0 0.5em 1.5em;
+  padding: 0;
+  list-style-position: outside;
+}
+
+.textContainer ul { list-style-type: disc; }
+.textContainer ol { list-style-type: decimal; }
+
+/* Match paragraph layout for word-by-word mode */
+.paragraphLike {
+  display: block;
+  white-space: normal;
+  text-align: inherit;
+}
+
+/* Heading style tweak for detected heading mode */
+.wordModeHeading {
+  font-weight: 600;
+  font-size: 1.3em;
+  line-height: 1.4;
+}
+/* =============================================== */
+/* Alignment normalization between Edit and Preview */
+/* =============================================== */
+
+/* Neutralize PnP RichText (Quill) internal padding and width */
+.textContainer :global(.ql-container.ql-snow) {
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  box-sizing: border-box;
+  width: 100% !important;
+}
+
+/* Normalize centered content */
+.textContainer :global(.ql-align-center) {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* Left alignment normalization */
+.textContainer :global(.ql-align-left),
+.textContainer :global(.ql-align-start) {
+  text-align: left;
+}
+
+/* Right alignment normalization */
+.textContainer :global(.ql-align-right),
+.textContainer :global(.ql-align-end) {
+  text-align: right;
+}
+
+/* Remove toolbar space impact during edit mode */
+.textContainer :global(.ql-toolbar.ql-snow) {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+}
+/* Prevent the RichText (Quill) editor from moving during alignment changes */
+.textContainer :global(.ql-container.ql-snow) {
+  padding: 0 !important;
+  margin: 0 auto !important;
+  border: none !important;
+  width: 100% !important;
+  box-sizing: border-box;
+}
+
+
+/* Prevent toolbar from shifting position */
+.textContainer :global(.ql-toolbar.ql-snow) {
+  position: static !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  width: 100% !important;
+  box-sizing: border-box;
+}
+
+/* When text is center or right aligned, Quill adds ql-align-* classes.
+   We override them so the text aligns inside the editor,
+   but the editor box itself remains fixed. */
+.textContainer :global(.ql-editor .ql-align-center) {
+  text-align: center !important;
+  margin: 0 auto !important;
+}
+.textContainer :global(.ql-editor .ql-align-right) {
+  text-align: right !important;
+  margin: 0 auto !important;
+}
+.textContainer :global(.ql-editor .ql-align-left),
+.textContainer :global(.ql-editor .ql-align-start) {
+  text-align: left !important;
+  margin: 0 auto !important;
+}
+
+/* Keep editor width fixed, but let Quill handle text alignment */
+.textContainer :global(.ql-editor) {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+  line-height: inherit !important;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  /* note: NO text-align here on purpose */
+}
+
